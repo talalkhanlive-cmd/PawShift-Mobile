@@ -1,154 +1,134 @@
 
-# PawShift – Cat Shelter Volunteer Scheduling App
+# PawShift – Cat Shelter Volunteer Scheduling
 
-PawShift is a mobile application prototype designed to improve volunteer scheduling and communication in a cat shelter.
+PawShift is a mobile application prototype designed to help cat shelters manage volunteer schedules, shift assignments and cat care information.
 
-This project was developed as part of the Product Design and Development course at Savonia University of Applied Sciences.
+**University:** Savonia University of Applied Sciences  
+**Course:** Product Design and Development  
+**Year:** 2026  
+**Project status:** Working prototype
 
 ## 1. Project Background
 
-The cat shelter has approximately 40 volunteers and 30 cats. The existing scheduling process uses shared spreadsheets and WhatsApp communication.
-
-This creates several problems:
+The project is based on a cat shelter with approximately 40 volunteers and 30 cats. 
+The main problems include:
 
 - Missed volunteer shifts
-- Duplicate bookings
-- Overlapping shifts
+- Duplicate and overlapping bookings
 - Lost shift swap requests
+- Communication difficulties
 - Difficulty finding replacement volunteers
-- Communication problems
-- Difficulty accessing cat care information
+- Accessing important cat care information
 
-The purpose of PawShift is to provide a simple and organised mobile application that addresses these problems.
+PawShift provides a simple mobile application to address these problems.
 
 ## 2. My Contribution
 
-During this project, I actively worked on understanding the project requirements, planning the application, making design decisions, reviewing functionality and improving the user experience.
+During this project, I worked on understanding the requirements, planning the application, reviewing the design, testing functionality and making improvements.
 
-My work included:
+My main activities included:
 
-- Analysing user requirements
+- Analysing project requirements
 - Planning the application structure
-- Reviewing and improving the user interface
+- Reviewing user interface design
 - Working on application functionality
-- Identifying problems and testing solutions
 - Testing different volunteer profiles
-- Testing the application on a physical Android phone
+- Identifying problems and checking improvements
+- Testing the application on my Android phone
 - Managing the GitHub repository
-- Setting up the development environment
-- Running and verifying automated tests
-- Preparing project documentation
+- Configuring GitHub Codespaces
+- Running automated tests
+- Preparing technical documentation
 
-## 3. Project Objectives
-
-The main objectives of PawShift are to:
-
-- Simplify volunteer scheduling.
-- Prevent duplicate and overlapping bookings.
-- Make shift cancellation and swapping easier.
-- Help coordinators manage volunteer assignments.
-- Provide important cat care information.
-- Improve accessibility for different users.
-- Reduce unnecessary communication between volunteers.
-
-## 4. Application Screens
+## 3. Application Screens
 
 The application consists of three main screens.
 
 ### Weekly Schedule
 
-- Displays the complete weekly schedule.
+- Displays the weekly volunteer schedule.
 - Shows available and assigned shifts.
-- Displays unfilled shifts.
+- Displays unfilled shifts and swap requests.
 - Provides All, Open and My Shifts filters.
-- Allows users to select different volunteer profiles.
-- Provides a weekly overview for the coordinator.
+- Allows switching between volunteer profiles.
+- Provides a coordinator overview.
 
 ### Shift Details
 
 - Displays shift information and responsibilities.
-- Shows assigned volunteers.
-- Allows eligible volunteers to join shifts.
-- Supports booking cancellation.
+- Allows volunteers to book and cancel shifts.
 - Supports requesting, withdrawing and accepting swaps.
 - Allows coordinators to assign, reassign and release volunteers.
 - Displays confirmation and error messages.
 
 ### Cat Care
 
-- Displays cat-specific care information.
+- Displays cat care information.
 - Shows important handling warnings.
-- Displays medication schedules.
+- Displays medication times.
 - Provides veterinary trip information.
-- Clearly identifies demonstration data.
+- Displays demonstration data separately from the facts provided in the project brief.
 
-## 5. Volunteer Profiles
+## 4. Volunteer Profiles
 
-The application includes five demonstration profiles representing different user needs.
-
-| Profile | Name | Responsibility |
+| Name | Profile | Main responsibility |
 |---|---|---|
-| Coordinator | Sanna | Manages volunteer shifts and assignments |
-| Student | Aino | Books shifts and requests swaps |
-| Retired volunteer | Eero | Works Tuesday mornings and uses large text |
-| Driver | Mikko | Handles veterinary transportation |
-| New volunteer | Lena | Performs tasks according to training restrictions |
+| Sanna | Coordinator | Manages volunteer assignments |
+| Aino | Student | Books shifts and requests swaps |
+| Eero | Retired volunteer | Works Tuesday mornings |
+| Mikko | Driver | Handles veterinary transportation |
+| Lena | New volunteer | Performs tasks according to training restrictions |
 
-These profiles demonstrate how the application supports different users and responsibilities.
+The five profiles demonstrate different user needs and responsibilities.
 
-## 6. Booking Rules
+## 5. Booking Rules
 
-The application includes scheduling rules to prevent incorrect bookings.
+The application checks the following rules:
 
-- A volunteer cannot book the same shift twice.
-- A volunteer cannot book overlapping shifts.
+- Duplicate bookings are prevented.
+- Overlapping bookings are prevented.
 - Full shifts cannot accept additional volunteers.
-- Untrained volunteers cannot independently perform medication-related shifts.
+- Untrained volunteers cannot independently administer medication.
 - Driver-only volunteers can only book veterinary trips.
-- Veterinary trips require a volunteer who can drive.
-- Coordinator assignments follow the same eligibility rules.
+- Veterinary trips require an eligible driver.
+- Coordinator assignments follow the same booking rules.
 
-These rules help maintain an organised and reliable volunteer schedule.
+The booking rules are separated from the user interface to maintain consistent application behaviour.
 
-## 7. User Interface and Accessibility
+## 6. User Interface and Accessibility
 
-The application uses a simple interface with forest-green and off-white colours.
+The application uses a simple forest-green and off-white colour scheme.
 
-The main design decisions include:
+Main design features:
 
 - Clear and readable text
 - Simple navigation
-- Large touch-friendly buttons
+- Touch-friendly buttons
 - Large text mode
-- Support for system font scaling
-- Clear confirmation and error messages
-- Status information displayed using both text and symbols
-- Layouts designed for smaller mobile screens
+- System font scaling
+- Confirmation and error messages
+- Status information using text and symbols
+- Layouts suitable for smaller mobile screens
 
-## 8. Technologies Used
+The retired volunteer profile automatically enables large text mode.
+
+The application uses a custom calendar and paw-print icon representing cats and volunteer scheduling.
+
+## 7. Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | JavaScript | Application programming |
-| React Native | Mobile user interface |
-| Expo | Mobile application development |
+| React Native | Mobile application interface |
+| Expo SDK 58 | Mobile development framework |
 | Node.js | Development environment |
 | npm | Dependency management |
-| Jest | Automated software testing |
+| Jest | Automated testing |
 | GitHub | Source code management |
-| GitHub Codespaces | Cloud development environment |
-| Expo Go | Physical mobile device testing |
+| GitHub Codespaces | Development environment |
+| Expo Go | Mobile application testing |
 
-## 9. Installation and Running the Application
-
-### Requirements
-
-- Node.js
-- npm
-- Expo Go on a compatible mobile phone
-- Internet connection
-
-## 10. Project Structure
+## 8. Project Structure
 
 ```bash
 PawShift-Mobile/
@@ -160,7 +140,10 @@ PawShift-Mobile/
 ├── README.md
 │
 ├── assets/
-│   └── Application icons
+│   ├── icon.png
+│   ├── favicon.png
+│   ├── android-icon-foreground.png
+│   └── android-icon-monochrome.png
 │
 ├── docs/
 │   └── screenshots/
@@ -176,46 +159,67 @@ PawShift-Mobile/
 └── src/
     ├── components/
     ├── data/
+    │   ├── cats.js
+    │   ├── shifts.js
+    │   └── volunteers.js
     ├── logic/
+    │   ├── bookingRules.js
+    │   ├── format.js
+    │   ├── navigation.js
+    │   └── pickerCandidates.js
     ├── screens/
+    │   ├── ScheduleScreen.js
+    │   ├── ShiftDetailsScreen.js
+    │   └── CatCareScreen.js
     └── theme.js
 ```
 
 The project structure separates the application interface, sample data, scheduling logic and automated tests.
 
-This makes the application easier to understand, maintain and improve.
-
-## 11. How the Application Works
+## 9. How the Application Works
 
 The application uses hard-coded sample data stored in JavaScript files.
 
-The basic application workflow is:
+The application workflow is:
 
-1. The user selects a volunteer profile.
-2. The application displays the weekly schedule.
-3. The user selects a shift.
-4. The application checks the booking rules.
-5. The requested action is accepted or rejected.
-6. The application updates the schedule.
-7. A confirmation or error message is displayed.
+1. Select a volunteer profile.
+2. View the weekly schedule.
+3. Select a shift.
+4. Choose an available action.
+5. Check booking eligibility.
+6. Accept or reject the requested action.
+7. Update the application state.
+8. Display a confirmation or error message.
 
 React state is used to manage application data and update the interface.
 
-The scheduling rules are separated from the user interface so that the same rules can be applied consistently to different actions.
+### Important Functions
 
-## 12. Testing and Validation
+| Function | Purpose |
+|---|---|
+| shiftsOverlap | Checks overlapping shifts |
+| freePlaces | Calculates available places |
+| checkCanBook | Checks booking eligibility |
+| joinShift | Books an available shift |
+| cancelShift | Cancels a booking |
+| requestSwap | Creates a swap request |
+| withdrawSwap | Withdraws a swap request |
+| acceptSwap | Accepts a swap request |
+| assignVolunteer | Assigns a volunteer |
+| reassignVolunteer | Replaces a volunteer |
+| releaseVolunteer | Removes a volunteer assignment |
+
+## 11. Testing
 
 The application was tested using automated tests and manual testing on a physical Android phone through Expo Go.
 
 ### Automated Testing
 
-The following command runs the automated tests:
-
 ```bash
 npm test
 ```
 
-### Final Test Results
+### Final Results
 
 | Test category | Result |
 |---|---|
@@ -224,54 +228,79 @@ npm test
 | Volunteer selection tests | 3/3 passed |
 | Total automated tests | 40/40 passed |
 | Test suites | 3/3 passed |
-| Failed automated tests | 0 |
+| Failed tests | 0 |
 | Android application bundling | Successful |
-| Physical Android application launch | Successful |
+| Physical Android launch | Successful |
 
 Automated test success rate: 100%.
 
 ### Manual Testing
 
-Manual testing included:
+I tested the main application features, including:
 
 - Application navigation
 - Volunteer profile switching
 - Shift booking
 - Shift cancellation
-- Shift reassignment
-- Swap requests
+- Shift swapping
+- Coordinator assignments
+- Volunteer reassignment
 - Medication restrictions
 - Driver restrictions
 - Large text mode
 - Cat care information
 
-The application was also transferred to a new GitHub repository and tested again successfully. All 40 automated tests passed after the transfer.
+All 40 automated tests passed again in the final GitHub Codespaces environment.
+
+## 12. Demo Scenarios
+
+| Profile | Action | Expected result |
+|---|---|---|
+| Coordinator | Assign an eligible volunteer | Assignment successful |
+| Coordinator | Assign an overlapping shift | Booking rejected |
+| Student | Book an available shift | Booking successful |
+| Student | Request a shift swap | Swap request displayed |
+| Retired volunteer | Select profile | Large text enabled |
+| Driver | Book a veterinary trip | Booking successful |
+| Driver | Book a normal feeding shift | Booking rejected |
+| New volunteer | Book an independent medication shift | Booking rejected |
 
 ## 13. Application Screenshots
 
-Application screenshots are available in the following directory:
+### Weekly Schedule
 
-[View application screenshots](docs/screenshots/)
+![Weekly Schedule](docs/screenshots/360-1-coord-schedule.png)
 
-These screenshots demonstrate the application interface, volunteer profiles, scheduling features and large text layouts.
+### Shift Details
 
-The screenshots in this folder are development browser renders.
+![Shift Details](docs/screenshots/360-2-coord-details-vet-picker.png)
 
-## 14. Current Limitations
+### Cat Care
 
-PawShift is a functional student prototype rather than a production application.
+![Cat Care](docs/screenshots/360-3-coord-catcare.png)
 
-The current limitations include:
+### Large Text Mode
+
+![Large Text Mode](docs/screenshots/320-7-retired-schedule.png)
+
+Additional development screenshots are available in the docs/screenshots directory.
+
+These images are browser renders created during development.
+
+## 14. Limitations
+
+PawShift is a working student prototype, not a production application.
 
 - No backend or database.
 - No real user authentication.
-- Hard-coded demonstration data.
-- One fixed sample week.
+- Uses hard-coded demonstration data.
+- Supports one sample week.
 - Data resets when the application reloads.
-- Changes are not shared between different devices.
+- Changes are not shared between devices.
 - No real-time notifications.
 - English language only.
-- No iPhone testing or formal accessibility audit.
+- Full accessibility testing has not been completed.
+- The application has not been tested on an iPhone.
 
 ## 15. Future Improvements
 
@@ -282,48 +311,27 @@ Possible future improvements include:
 - Real-time data synchronisation
 - Push notifications
 - Calendar integration
-- Multiple language support
 - Volunteer availability management
 - Recurring shift scheduling
+- Multiple language support
 - Further accessibility testing
 
 ## 16. Learning Outcomes
 
-Through this project, I improved my understanding of:
+Through this project, I improved my understanding of mobile application development, user-centred design, software requirements, JavaScript, React Native, application testing, debugging and GitHub management.
 
-- User-centred product design
-- Mobile application development
-- Application requirements
-- User interface design
-- JavaScript and React Native
-- Scheduling and validation logic
-- Software testing and debugging
-- GitHub repository management
-- Technical documentation
-
-The project also helped me understand the importance of testing an application with different user profiles and identifying problems before final delivery.
+The project also helped me understand the importance of separating application logic from the user interface and testing different user needs.
 
 ## 17. Conclusion
 
-PawShift demonstrates how a mobile application can help cat shelters organise volunteer schedules, manage shift assignments and provide important cat care information.
+PawShift demonstrates how mobile technology can improve volunteer scheduling and communication in a cat shelter.
 
-The application provides three functional screens, five demonstration user profiles and scheduling rules that prevent incorrect bookings.
+The application includes three functional screens, five volunteer profiles, booking validation rules and accessibility features.
 
-The prototype has been successfully launched on an Android device, and all 40 automated tests have passed.
+The prototype runs successfully on an Android phone, and all 40 automated tests have passed.
 
-This project provides a foundation for developing a more complete volunteer management system in the future.
+The project provides a foundation for a more complete volunteer management system in the future.
 
----
-
-**Project:** PawShift
-
-**Course:** Product Design and Development
-
-**Institution:** Savonia University of Applied Sciences
-
-**Year:** 2026
-
-**Status:** Working Prototype
 
 
    
